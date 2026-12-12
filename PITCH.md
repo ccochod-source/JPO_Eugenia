@@ -31,7 +31,7 @@ Durée : environ 3 min 30. À deux, une personne peut faire les slides 1 à 5 (a
 
 ## Slide 6 — Le marché
 
-« Le marché solaire français pèse environ 420 millions d'euros, dont 120 millions rien qu'en supermarché. Notre cible, ce sont les 18–35 ans : étudiants, surfeurs, voyageurs. Ils veulent consommer mieux sans payer plus, et ils vivent sur Instagram et TikTok. Les grandes marques ont des gammes « respectueuses des océans », mais presque aucune ne propose la recharge. C'est notre place. »
+« Le marché solaire français pèse environ 420 millions d'euros, dont 120 millions rien qu'en supermarché. Notre cible, ce sont les 18–35 ans : étudiants, surfeurs, voyageurs. Ils veulent consommer mieux sans payer plus, et ils vivent sur Instagram et TikTok. »
 
 ## Slide 7 — La concurrence
 
