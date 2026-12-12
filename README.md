@@ -8,6 +8,7 @@ SALINE est une protection solaire minérale (sans oxybenzone ni octinoxate) dans
 
 - `index.html` : le site e-commerce (best-sellers, formats visage / voyage / corps, panier et paiement de démonstration). Il s'ouvre directement dans un navigateur, ou en ligne via GitHub Pages.
 - `*.jpg` : les photos du site.
+- `PITCH.md` : le script du pitch oral, slide par slide, avec les questions probables du jury.
 - `deck/` : les sources du pitch deck (8 slides : problème, solution, gamme, marché, business model, go-to-market, demande).
 
 ## Gamme
