@@ -1,6 +1,6 @@
 # SALINE — Script du pitch oral
 
-Durée : environ 2 min 30. À deux, une personne peut faire les slides 1 à 4 (avec la démo du site) et l'autre les slides 5 à 8.
+Durée : environ 2 min 45. À deux, une personne peut faire les slides 1 à 4 (avec la démo du site) et l'autre les slides 5 à 9.
 
 ---
 
@@ -33,14 +33,18 @@ Durée : environ 2 min 30. À deux, une personne peut faire les slides 1 à 4 (a
 
 « Notre modèle est simple : on vend l'étui une fois, et la recharge chaque été. Le premier achat fait entrer le client, et les recharges à 29,90 € créent du revenu récurrent. La livraison offerte dès 40 € fait monter le panier. Et quand un client nous renvoie son étui vide, il revient vers nous. »
 
-## Slide 7 — Le lancement
+## Slide 7 — Nos marges
+
+« Sur chaque stick vendu 19,90 €, il nous reste environ 12 € de marge brute, soit 73 %. Et notre produit le plus rentable, c'est la recharge : 82 % de marge, parce qu'on ne refabrique pas l'étui. C'est pour ça que tout notre modèle pousse à recharger. Ces coûts sont des hypothèses : notre premier lot servira à les valider. »
+
+## Slide 8 — Le lancement
 
 « On lance là où notre cible prend le soleil :
 - au printemps, des précommandes en ligne et du contenu avec des micro-influenceurs surf et voyage ;
 - l'été, des pop-up sur les plages du Var et des partenariats avec les écoles de surf et les clubs de plongée ;
 - à la rentrée, la relance des recharges et le parrainage, avec les BDE étudiants pour les voyages. »
 
-## Slide 8 — La demande
+## Slide 9 — La demande
 
 « On cherche 10 000 € pour produire un premier lot, tester les recharges sur un été et lancer la boutique. Notre ambition : que la recharge de crème solaire devienne un réflexe, comme la gourde. SALINE : protège ta peau, pas au détriment des coraux. Et surtout… ne finis pas grillé. Merci ! »
 
@@ -50,6 +54,6 @@ Durée : environ 2 min 30. À deux, une personne peut faire les slides 1 à 4 (a
 
 - **« Le matériau existe vraiment ? »** Oui, on sait déjà mouler des biocomposites à base de noyaux d'olive. C'est le matériau qu'on vise, mais on n'a pas encore de fournisseur.
 - **« Pourquoi vous plutôt qu'une grande marque ? »** Parce qu'on réunit les trois : minéral, rechargeable et local. Et surtout, la recharge nous garde le client d'un été à l'autre.
-- **« Combien ça coûte à produire ? »** On n'a pas encore les coûts exacts : c'est justement ce que le premier lot doit nous apprendre.
+- **« Combien ça coûte à produire ? »** Selon nos hypothèses, environ 4,50 € pour un stick (formule, étui en olive, remplissage et emballage), 7,90 € pour le 250 ml, 4,20 € pour le 100 ml et 4,50 € pour 3 recharges. Le premier lot sert à valider ces coûts avec un fabricant.
 - **« D'où vient le chiffre du marché ? »** Environ 420 M€ tous circuits selon une estimation de Businesscoot (2021), et 120 M€ en grandes surfaces selon Circana (2023).
 - **« À quoi serviront les 10 000 € ? »** [Votre répartition : premier lot, moules de l'étui, contenu et influenceurs, site.]
