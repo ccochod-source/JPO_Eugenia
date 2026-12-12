@@ -54,11 +54,11 @@ Durée : environ 3 min 30. À deux, une personne peut faire les slides 1 à 5 (a
 
 ## Slide 11 — Valorisation (méthode Berkus)
 
-« Pour estimer notre valeur, on a utilisé la méthode Berkus, faite pour les start-up qui ne vendent pas encore : jusqu'à 500 000 € par critère. On s'est notés honnêtement. Une vraie idée sur un vrai marché : 250 000 €. Un prototype : 75 000 €. Une équipe motivée : 100 000 €. Pas encore de partenaires ni de ventes : zéro. Total : environ 425 000 €. Les 10 000 € qu'on demande représentent donc environ 2,3 % de SALINE. »
+« Pour estimer notre valeur, on a utilisé la méthode Berkus, faite pour les start-up qui ne vendent pas encore : jusqu'à 500 000 € par critère. On s'est notés honnêtement. Une vraie idée sur un vrai marché : 250 000 €. Un prototype : 75 000 €. Une équipe motivée : 100 000 €. Pas encore de partenaires ni de ventes : zéro. Total : environ 425 000 €. On demande 100 000 € contre 15 %, soit une valorisation d'environ 567 000 € avant levée. C'est plus que Berkus : on le justifie par les partenaires qu'on va signer avec cet argent. »
 
 ## Slide 12 — La demande
 
-« On cherche 10 000 € pour produire un premier lot, tester les recharges sur un été et lancer la boutique. Notre ambition : que la recharge de crème solaire devienne un réflexe, comme la gourde. SALINE : protège ta peau, pas au détriment des coraux. Et surtout… ne finis pas grillé. Merci ! »
+« On cherche 100 000 € contre 15 % du capital pour produire un premier lot, tester les recharges sur un été et lancer la boutique. Notre ambition : que la recharge de crème solaire devienne un réflexe, comme la gourde. SALINE : protège ta peau, pas au détriment des coraux. Et surtout… ne finis pas grillé. Merci ! »
 
 ---
 
@@ -68,9 +68,10 @@ Durée : environ 3 min 30. À deux, une personne peut faire les slides 1 à 5 (a
 - **« Pourquoi vous plutôt qu'une grande marque ? »** Parce qu'on réunit les trois : minéral, rechargeable et local. Et surtout, la recharge nous garde le client d'un été à l'autre.
 - **« Combien ça coûte à produire ? »** Selon nos hypothèses, environ 4,50 € pour un stick (formule, étui en olive, remplissage et emballage), 7,90 € pour le 250 ml, 4,20 € pour le 100 ml et 4,50 € pour 3 recharges. Le premier lot sert à valider ces coûts avec un fabricant.
 - **« D'où vient le chiffre du marché ? »** Environ 420 M€ tous circuits selon une estimation de Businesscoot (2021), et 120 M€ en grandes surfaces selon Circana (2023).
-- **« À quoi serviront les 10 000 € ? »** [Votre répartition : premier lot, moules de l'étui, contenu et influenceurs, site.]
+- **« À quoi serviront les 100 000 € ? »** [Votre répartition : premier lot, moules de l'étui, contenu et influenceurs, site.]
 - **« C'est vraiment non cancérigène ? »** Aucun ingrédient de la formule n'est classé cancérogène (CMR), et ces substances sont de toute façon interdites dans les cosmétiques en Europe. Sur l'emballage, on ne pourra pas écrire « non cancérigène » : la réglementation interdit les allégations qui suggèrent que les produits concurrents seraient dangereux.
 - **« Quel laboratoire ? »** [Nom du laboratoire partenaire, à trouver.]
 - **« Pourquoi 425 k€ ? »** Méthode Berkus : 5 critères notés jusqu'à 500 k€ chacun. Idée 250 k€, prototype 75 k€, équipe 100 k€, partenariats 0, ventes 0. Signer un laboratoire et un fournisseur d'étui ferait monter la valeur.
 - **« Vous avez vraiment 98/100 sur Yuka ? »** C'est notre objectif : le produit n'existe pas encore, donc il n'a pas de note. Une formule courte et minérale vise ce score.
 - **« Et vos concurrents ? »** On ne les attaque pas sur la sécurité : leurs produits respectent la même réglementation européenne. Notre différence, c'est la recharge sur toute la gamme solaire et l'étui en noyaux d'olive.
+- **« 15 % pour 100 k€, c'est plus que votre Berkus ? »** Oui : 100 k€ pour 15 % donne environ 567 k€ avant levée, contre 425 k€ avec Berkus. On assume l'écart : une partie des fonds sert à signer le laboratoire et le fournisseur d'étui, les deux critères notés à zéro aujourd'hui. On reste ouverts à négocier.
