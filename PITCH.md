@@ -1,6 +1,6 @@
 # SALINE — Script du pitch oral
 
-Durée : environ 3 min. À deux, une personne peut faire les slides 1 à 5 (avec la démo du site) et l'autre les slides 6 à 10.
+Durée : environ 3 min 15. À deux, une personne peut faire les slides 1 à 5 (avec la démo du site) et l'autre les slides 6 à 11.
 
 ---
 
@@ -48,7 +48,11 @@ Durée : environ 3 min. À deux, une personne peut faire les slides 1 à 5 (avec
 - l'été, des pop-up sur les plages du Var et des partenariats avec les écoles de surf et les clubs de plongée ;
 - à la rentrée, la relance des recharges et le parrainage, avec les BDE étudiants pour les voyages. »
 
-## Slide 10 — La demande
+## Slide 10 — Valorisation (méthode Berkus)
+
+« Pour estimer notre valeur, on a utilisé la méthode Berkus, faite pour les start-up qui ne vendent pas encore : jusqu'à 500 000 € par critère. On s'est notés honnêtement. Une vraie idée sur un vrai marché : 250 000 €. Un prototype : 75 000 €. Une équipe motivée : 100 000 €. Pas encore de partenaires ni de ventes : zéro. Total : environ 425 000 €. Les 10 000 € qu'on demande représentent donc environ 2,3 % de SALINE. »
+
+## Slide 11 — La demande
 
 « On cherche 10 000 € pour produire un premier lot, tester les recharges sur un été et lancer la boutique. Notre ambition : que la recharge de crème solaire devienne un réflexe, comme la gourde. SALINE : protège ta peau, pas au détriment des coraux. Et surtout… ne finis pas grillé. Merci ! »
 
@@ -63,3 +67,4 @@ Durée : environ 3 min. À deux, une personne peut faire les slides 1 à 5 (avec
 - **« À quoi serviront les 10 000 € ? »** [Votre répartition : premier lot, moules de l'étui, contenu et influenceurs, site.]
 - **« C'est vraiment non cancérigène ? »** Aucun ingrédient de la formule n'est classé cancérogène (CMR), et ces substances sont de toute façon interdites dans les cosmétiques en Europe. Sur l'emballage, on ne pourra pas écrire « non cancérigène » : la réglementation interdit les allégations qui suggèrent que les produits concurrents seraient dangereux.
 - **« Quel laboratoire ? »** [Nom du laboratoire partenaire, à trouver.]
+- **« Pourquoi 425 k€ ? »** Méthode Berkus : 5 critères notés jusqu'à 500 k€ chacun. Idée 250 k€, prototype 75 k€, équipe 100 k€, partenariats 0, ventes 0. Signer un laboratoire et un fournisseur d'étui ferait monter la valeur.
